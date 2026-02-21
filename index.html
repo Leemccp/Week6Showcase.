@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 6 Media Showcase</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <h1>Week 6 Media Showcase</h1>
+    <p class="subtitle">A simple page showcasing properly attributed online media.</p>
+  </header>
+
+  <main class="grid">
+    <!-- Sidebar / Instructions -->
+    <aside class="sidebar">
+      <h2>Credits & Notes</h2>
+      <ul>
+        <li>Image and audio are from Pixabay and attributed below.</li>
+        <li>Video is embedded from YouTube.</li>
+        <li>Media sections have a different background color than the rest of the page.</li>
+      </ul>
+    </aside>
+
+    <!-- IMAGE (Pixabay) -->
+    <section class="card media-card" id="pixabay-image">
+      <h2>Pixabay Image</h2>
+
+      <!-- Replace src with your downloaded Pixabay image file in your repo -->
+      <img
+        class="media-img"
+        src="images/pixabay-image.jpg"
+        alt="Describe what the image shows"
+      />
+
+      <p class="download">
+        Download link:
+        <a href="PASTE_PIXABAY_IMAGE_DOWNLOAD_LINK_HERE" target="_blank" rel="noopener">
+          Pixabay image download
+        </a>
+      </p>
+
+      <p class="desc">Description: One-sentence description of what this image shows.</p>
+
+      <p class="attrib">
+        Attribution: Image by <strong>AUTHOR_NAME_HERE</strong> from Pixabay
+        (<a href="PASTE_PIXABAY_IMAGE_PAGE_LINK_HERE" target="_blank" rel="noopener">source</a>)
+      </p>
+    </section>
+
+    <!-- AUDIO (Pixabay) -->
+    <section class="card media-card" id="pixabay-audio">
+      <h2>Pixabay Audio</h2>
+
+      <!-- Option A: Use a local audio file you downloaded from Pixabay -->
+      <audio controls>
+        <source src="audio/pixabay-audio.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
+      </audio>
+
+      <p class="download">
+        Download link:
+        <a href="PASTE_PIXABAY_AUDIO_DOWNLOAD_LINK_HERE" target="_blank" rel="noopener">
+          Pixabay audio download
+        </a>
+      </p>
+
+      <p class="desc">Description: One-sentence description of what this audio is.</p>
+
+      <p class="attrib">
+        Attribution: Audio by <strong>AUTHOR_NAME_HERE</strong> from Pixabay
+        (<a href="PASTE_PIXABAY_AUDIO_PAGE_LINK_HERE" target="_blank" rel="noopener">source</a>)
+      </p>
+    </section>
+
+    <!-- YOUTUBE VIDEO -->
+    <section class="card media-card" id="youtube-video">
+      <h2>YouTube Video</h2>
+
+      <!-- Replace VIDEO_ID with the YouTube video id -->
+      <div class="video-wrap">
+        <iframe
+          src="https://www.youtube.com/embed/VIDEO_ID"
+          title="YouTube video player"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <p class="download">
+        Video link:
+        <a href="https://www.youtube.com/watch?v=VIDEO_ID" target="_blank" rel="noopener">
+          Watch on YouTube
+        </a>
+      </p>
+
+      <p class="desc">Description: One-sentence description of what this video is about.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Week 6 Showcase</p>
+  </footer>
+</body>
+</html>
